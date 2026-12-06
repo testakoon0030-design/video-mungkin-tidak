@@ -74,6 +74,7 @@ jobs:
         run: |
           node scripts/bridge-stills.mjs out/stills/frame_ "${{ inputs.frames }}" 1
           ls -lah out/stills
+          python scripts/check-stills.py out/stills
 
       - name: Render video (1080x1920)
         if: inputs.mode == 'video'

@@ -57,6 +57,7 @@ tidak pernah otomatis saat push.
 3. Klik **Run workflow**.
 4. Pilih `mode`:
    - `stills` — tes gambar diam 1080x1920. Isi `frames`, contoh `100,400`.
+     Workflow otomatis gagal kalau gambarnya kosong (satu warna).
    - `video` — render video penuh 1080x1920 (bukan 2K).
 5. Setelah selesai, hasilnya ada di bagian **Artifacts** dan otomatis terhapus
    setelah **1 hari**.
