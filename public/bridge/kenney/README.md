@@ -1,11 +1,9 @@
-# Kenney kit props (optional)
+# Kenney kit props
 
 The bridge scene loads GLB props from `public/bridge/kenney/` via
 `staticFile("bridge/kenney/<name>.glb")`.
 
-Trees, bushes and hedges are drawn procedurally by `build.ts` (`VEG`), so the
-scene still renders without any GLB files. The following props are loaded from
-this folder and are simply skipped when a file is missing:
+This folder already contains the props used by the scene:
 
 ```
 flower_redA.glb
@@ -21,6 +19,7 @@ windmill.glb
 canoe.glb
 ```
 
-The assets are CC0 from [Kenney](https://kenney.nl/). Put the `.glb` files in
-this folder, keeping the names above. `public/bridge/kenney/License.txt` can
-hold the Kenney license text.
+Trees, bushes and hedges are drawn procedurally by `build.ts` (`VEG`), so the
+scene still renders if a GLB file is removed; missing props are skipped. The
+assets are CC0 from [Kenney](https://kenney.nl/). Keep the names above and see
+`License.txt` for the license text.

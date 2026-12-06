@@ -67,10 +67,11 @@ kalau belum ada, video tetap dirender tanpa audio.
 
 ## Catatan aset
 
-Scene tetap bisa dirender tanpa file GLB: pohon, semak, dan pagar dibuat
-prosedural oleh `build.ts`. Prop dari Kenney (bunga, lentera, gerobak, kios,
-kincir, kano) akan dilewati kalau file `.glb`-nya belum ada. Detail nama file
-ada di `public/bridge/kenney/README.md`.
+Prop Kenney (bunga, lentera, gerobak, kios, kincir, kano) sudah disertakan di
+`public/bridge/kenney/` dengan lisensi CC0. Pohon, semak, dan pagar tetap
+dibuat prosedural oleh `build.ts`. Kalau salah satu file `.glb` dihapus, prop
+itu dilewati dan scene tetap bisa dirender. Detail ada di
+`public/bridge/kenney/README.md`.
 
 ## Skill
 
